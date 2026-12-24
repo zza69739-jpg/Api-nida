@@ -1,89 +1,100 @@
-<!DOCTYPE html>
-<html lang="ur">
-<head>
+ <!DOCTYPE html>
+<html><head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Api Nida - My Best Sister</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(180deg,#ffe0ef,#fff5f9,#e3f2fd);color:#444;text-align:center;overflow-x:hidden}
-.heart{position:fixed;top:-20px;font-size:24px;animation:fall 6s linear infinite;z-index:1}
-@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
-@keyframes pop{0%{transform:scale(.8);opacity:0}100%{transform:scale(1);opacity:1}}
-.wrap{max-width:520px;margin:auto;padding:25px 16px 50px;position:relative;z-index:2}
-.card{background:#fff;border-radius:28px;padding:28px 22px;margin:22px 0;box-shadow:0 10px 30px rgba(233,30,99,.18);animation:pop .7s ease}
-h1{color:#e91e63;font-size:48px;margin:8px 0}
-h2{color:#d81b60;font-size:28px}
-h3{color:#e91e63}
+body{margin:0;font-family:Arial;text-align:center;background:linear-gradient(#ffe0ef,#fff,#e3f2fd);color:#333}
+.wrap{max-width:540px;margin:auto;padding:20px 14px 60px}
+.card{background:#fff;border-radius:28px;padding:28px 20px;margin:22px 0;box-shadow:0 10px 30px rgba(233,30,99,.2)}
+h1{color:#e91e63;font-size:46px;margin:5px}h2{color:#d81b60}
 p{font-size:18px;line-height:1.7}
-.big{font-size:70px}
-.btn{background:linear-gradient(45deg,#e91e63,#ff4081);color:#fff;border:0;padding:16px 28px;border-radius:40px;font-size:19px;font-weight:bold;cursor:pointer;box-shadow:0 6px 18px rgba(233,30,99,.35)}
-.btn:active{transform:scale(.96)}
-.reason{background:#fff0f6;border-radius:18px;padding:16px;margin:12px 0;font-size:18px;text-align:left}
-#surprise{display:none;background:#e91e63;color:#fff;border-radius:22px;padding:24px;margin-top:20px;font-size:22px;line-height:1.6}
-.stars{font-size:30px;letter-spacing:6px}
-.letter{background:#fff8e1;border:2px dashed #ffb300}
-.footer{font-size:20px;color:#1565c0;font-weight:bold;margin-top:25px}
-</style>
-</head>
-<body>
+.photo{font-size:90px;background:linear-gradient(#ffe0ef,#fff);border-radius:24px;padding:25px}
+.black{background:#111;color:#ffd700;border:3px solid #ffd700}
+.black h1,.black h2{color:#ffd700}.black p{color:#fff3c4}
+.btn{background:#e91e63;color:#fff;border:0;padding:16px 26px;border-radius:40px;font-size:18px;font-weight:bold;margin:6px}
+.gold{background:linear-gradient(45deg,#b8860b,#ffd700);color:#111}
+#game{position:relative;height:300px;background:linear-gradient(#ffe0ef,#e3f2fd);border-radius:24px;overflow:hidden}
+.heartBtn{position:absolute;font-size:42px;background:none;border:0}
+.shayari{background:#fff8e1;border:2px dashed #ffb300;font-style:italic}
+.letter{background:#fff3e0;border:2px solid #ffcc80}
+.cert{border:6px double #e91e63;background:#fffde7}
+.gift{font-size:70px;background:none;border:0;margin:8px}
+.meter{height:32px;background:#eee;border-radius:30px;overflow:hidden}
+#bar{height:100%;width:0;background:linear-gradient(90deg,#ff4081,#e91e63);color:#fff;font-weight:bold;line-height:32px;transition:1s}
+.hide{display:none;background:#e91e63;color:#fff;padding:22px;border-radius:20px;font-size:21px;margin-top:16px}
+.reason{background:#fff0f6;padding:15px;border-radius:16px;margin:10px 0;text-align:left;font-size:18px}
+</style></head>
+<body><div class="wrap">
+
+<div class="card"><div class="photo">👩‍👦🌸🤲</div>
+<h1>Api Nida</h1><h2>My Best Sister</h2>
+<p>Aap mere liye itna kuch karti hain, thank you so much Api 🌸</p><p>⭐⭐⭐⭐⭐</p></div>
+
+<div class="card black"><div style="font-size:60px">👑</div>
+<h1>API NIDA</h1><h2>Queen Of Our Home</h2>
+<p>Naam chota hai, lekin dil bohat bara hai.</p>
+<button class="btn gold" onclick="alert('Api Nida is a Queen 👑')">Royal Surprise ✨</button></div>
+
+<div class="card"><h2>🎮 Game Khelo Api</h2>
+<p>10 phool pakro, surprise khule ga</p>
+<h3>Score: <span id="score">0</span>/10</h3>
+<div id="game"></div>
+<div id="win" class="hide">🎉 Jeet Gayi Api! Aap best hain 🌸</div></div>
+
+<div class="card shayari"><h2>🌸 Shayari Api Ke Liye</h2>
+<p>Behen ka pyar duaon jaisa hota hai,<br>Har mushkil me sath khara hota hai.</p>
+<p>Api Nida jaisi behen naseeb walon ko milti hai,<br>Aap muskurayen to ghar me roshni hoti hai.</p>
+<p>Allah aapko hamesha khush rakhe Api 🤲</p></div>
+
+<div class="card letter"><h2>💌 Api Ke Naam Letter</h2>
+<p>Pyari Api,</p>
+<p>Main roz bol nahi pata, lekin aap mere liye sab se khaas hain.</p>
+<p>Jab main udaas hua, aap ne mujhe hasaya.<br>Har kaam me aap ne meri madad ki.</p>
+<p>Dil se shukriya Api. 🤲🌸</p></div>
+
+<div class="card"><h2>🎁 Ek Gift Chuno Api</h2>
+<button class="gift" onclick="gift(1)">🎁</button>
+<button class="gift" onclick="gift(2)">🎁</button>
+<button class="gift" onclick="gift(3)">🎁</button>
+<div id="giftMsg" class="hide"></div></div>
+
+<div class="card"><h2>🌸 Izzat Meter</h2>
+<p>Bhai ke dil me Api ki izzat kitni hai?</p>
+<div class="meter"><div id="bar">0%</div></div><br>
+<button class="btn" onclick="izzat()">Check Karo 🌸</button></div>
+
+<div class="card"><h2>❓ Api Quiz</h2>
+<p>Duniya ki best Api kon hai?</p>
+<button class="btn" onclick="alert('Galat 😜 Dobara socho')">Koi Aur</button>
+<button class="btn" onclick="document.getElementById('quiz').style.display='block'">Api Nida 👑</button>
+<div id="quiz" class="hide">Bilkul sahi jawab! 🎉</div></div>
+
+<div class="card cert"><div style="font-size:55px">🏆</div>
+<h2>Certificate</h2><p>Ye certificate diya jata hai</p>
+<h1 style="font-size:38px">Api Nida</h1>
+<p>ko, duniya ki <b>Best Sister</b> hone par</p>
+<p>⭐⭐⭐⭐⭐</p><p>From Your Brother 💙</p></div>
+
+<div class="card"><h2>Thank You Api 🌸</h2>
+<div class="reason">🌸 Aap mera khayal rakhti hain</div>
+<div class="reason">🤲 Aap mere liye dua karti hain</div>
+<div class="reason">👑 Aap No.1 Api hain</div>
+<p><b>From Your Brother 💙</b></p></div>
+
+</div>
 <script>
-for(let i=0;i<25;i++){
-let h=document.createElement('div');
-h.className='heart';
-h.innerHTML=['💗','🌸','💖','✨'][i%4];
-h.style.left=Math.random()*100+'vw';
-h.style.animationDelay=(Math.random()*6)+'s';
-h.style.fontSize=(18+Math.random()*22)+'px';
-document.body.appendChild(h);
-}
+let score=0,game=document.getElementById('game');
+function makeFlower(){if(score>=10)return;
+let b=document.createElement('button');b.className='heartBtn';b.innerHTML='🌸';
+b.style.left=Math.random()*80+'%';b.style.top=Math.random()*80+'%';
+b.onclick=function(){score++;document.getElementById('score').innerText=score;b.remove();
+if(score>=10)document.getElementById('win').style.display='block';else makeFlower();};
+game.appendChild(b);
+setTimeout(()=>{if(b.parentNode){b.remove();makeFlower();}},1800);}
+makeFlower();
+function gift(n){let m=document.getElementById('giftMsg');m.style.display='block';
+m.innerHTML=n==2?'🎉 Bara Surprise! Api Nida Best Sister Ever 🌸':'🌸 Phool aapke liye Api! Ek aur try karo';}
+function izzat(){let b=document.getElementById('bar');b.style.width='100%';b.innerText='1000000% 🌸';}
 </script>
-<div class="wrap">
-<div class="card">
-<div class="big">👩‍👦💗</div>
-<h1>Api Nida</h1>
-<h2>My Best Sister 🌸</h2>
-<div class="stars">⭐⭐⭐⭐⭐</div>
-<p>Duniya ki sab se pyari Api ke liye<br>ek choti si surprise website</p>
-</div>
-<div class="card">
-<h2>Thank You Api 💖</h2>
-<p>Aap mere liye itna kuch karti hain.</p>
-<p>Mere har kaam me meri madad karti hain.</p>
-<p>Jab main pareshan hota hoon,<br>aap hamesha mere sath hoti hain.</p>
-<p><b>Is liye dil se Thank You!</b></p>
-</div>
-<div class="card">
-<h2>Aap Best Kyun Hain? 🌷</h2>
-<div class="reason">1. 💗 Aap mera bohat khayal rakhti hain</div>
-<div class="reason">2. 🌸 Aap mere saare kaam kar deti hain</div>
-<div class="reason">3. 😊 Aap mujhe hamesha hasati hain</div>
-<div class="reason">4. 🤲 Aap mere liye dua karti hain</div>
-<div class="reason">5. 👑 Aap duniya ki No.1 Api hain</div>
-</div>
-<div class="card letter">
-<h2>💌 Api Ke Naam Letter</h2>
-<p>Pyari Api Nida,</p>
-<p>Shayad main roz bol nahi pata,<br>lekin aap mere liye bohat khaas hain.</p>
-<p>Allah aapko hamesha khush rakhe,<br>sehat de aur kamyabi de. Ameen 🤲</p>
-</div>
-<div class="card">
-<h2>Ek Surprise Hai 🎁</h2>
-<p>Neeche wala button dabao Api</p>
-<button class="btn" onclick="showSurprise()">Click Karo Api 💗</button>
-<div id="surprise">
-🎉 Surprise! 🎉<br>
-Aap duniya ki sab se best Api hain!<br>
-Love You Api Nida 💗🌸
-</div>
-</div>
-<div class="footer">From Your Brother 💙</div>
-</div>
-<script>
-function showSurprise(){
-document.getElementById('surprise').style.display='block';
-alert('Api Nida is the Best Sister! 💗');
-}
-</script>
-</body>
-</html>
+</body></html>
